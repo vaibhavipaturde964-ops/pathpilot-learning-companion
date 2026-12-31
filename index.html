@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PathPilot – Your Smart Learning Companion</title>
+  <meta
+    name="description"
+    content="PathPilot helps learners explore AI & ML, Web Development, Data Science, UI/UX, and Cybersecurity with a discovery quiz, weekly study planner, project idea generator, and curated free resources."
+  />
+  <meta property="og:title" content="PathPilot – Your Smart Learning Companion" />
+  <meta
+    property="og:description"
+    content="Structured tech learning paths, transparent discovery quiz, local weekly study planner, project generator, and official free resources."
+  />
+  <meta property="og:image" content="assets/og-preview.svg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('pathpilot_theme');
+        if (savedTheme === 'dark' || savedTheme === 'light') {
+          document.documentElement.setAttribute('data-theme', savedTheme);
+        }
+      } catch (e) {
+        // Default light theme applies when storage is unavailable.
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="PathPilot home">
+        <img src="assets/logo-mark.svg" alt="" width="38" height="38" class="brand-logo" />
+        <span class="brand-text">Path<span class="text-gradient">Pilot</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#paths" class="nav-link">Paths</a>
+        <a href="#study-materials" class="nav-link">Study Materials</a>
+        <a href="#quiz" class="nav-link">Quiz</a>
+        <a href="#planner" class="nav-link">Planner</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#resources" class="nav-link">Resources</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="themeToggle"
+          aria-label="Switch to dark mode"
+          aria-pressed="false"
+          title="Toggle light or dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a href="#quiz" class="btn btn-primary btn-sm nav-cta">Start Quiz</a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <nav class="container mobile-nav" aria-label="Mobile navigation">
+        <a href="#paths" class="mobile-nav-link">Learning Paths</a>
+        <a href="#study-materials" class="mobile-nav-link">Study Materials</a>
+        <a href="#quiz" class="mobile-nav-link">Career Discovery Quiz</a>
+        <a href="#planner" class="mobile-nav-link">Weekly Study Planner</a>
+        <a href="#projects" class="mobile-nav-link">Project Idea Generator</a>
+        <a href="#resources" class="mobile-nav-link">Resources Hub</a>
+        <a href="#how-it-works" class="mobile-nav-link">How It Works</a>
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#faq" class="mobile-nav-link">FAQ</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+        <a href="#quiz" class="btn btn-primary btn-block">Take Discovery Quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Hero Section -->
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+        <div class="hero-grid-pattern"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Your Smart Learning Companion</span>
+          </div>
+
+          <h1 id="hero-title" class="hero-title">
+            Navigate your tech career with
+            <span class="text-gradient">clarity and structure.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Skip the tutorial overwhelm. Choose from five curated learning paths, match your
+            strengths with a transparent discovery quiz, plan your weekly routine, and turn
+            scoped project ideas into real portfolio work.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#quiz" class="btn btn-primary btn-lg">
+              <span>Take Discovery Quiz</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#paths" class="btn btn-secondary btn-lg">Explore 5 Paths</a>
+          </div>
+
+          <ul class="hero-pillars" aria-label="Included tools">
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 6L9 17l-5-5"></path>
+              </svg>
+              <span>5 Structured Paths</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 6L9 17l-5-5"></path>
+              </svg>
+              <span>Rule-Based Quiz</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 6L9 17l-5-5"></path>
+              </svg>
+              <span>Local Weekly Planner</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 6L9 17l-5-5"></path>
+              </svg>
+              <span>Free &amp; Client-Side</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Live Interactive SaaS Dashboard Preview -->
+        <div class="hero-visual reveal reveal-delay-1">
+          <div class="dashboard-window" aria-label="Interactive learning path workspace preview">
+            <div class="dashboard-chrome">
+              <div class="chrome-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="chrome-title">PathPilot Workspace</span>
+              <span class="chrome-badge">Interactive Preview</span>
+            </div>
+
+            <div class="dashboard-tabs" id="heroPreviewTabs" role="tablist" aria-label="Preview learning path">
+              <!-- Populated dynamically by script.js -->
+            </div>
+
+            <div class="dashboard-body" id="heroPreviewBody" role="tabpanel" aria-live="polite">
+              <!-- Populated dynamically by script.js -->
+            </div>
+          </div>
+
+          <div class="floating-card floating-card-top" aria-hidden="true">
+            <div class="floating-icon floating-icon-cyan">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="floating-label">Study Rhythm</span>
+              <strong class="floating-value">Mon–Sun Planner</strong>
+            </div>
+          </div>
+
+          <div class="floating-card floating-card-bottom" aria-hidden="true">
+            <div class="floating-icon floating-icon-indigo">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 12l2 2 4-4"></path>
+                <rect x="3" y="4" width="18" height="16" rx="3"></rect>
+              </svg>
+            </div>
+            <div>
+              <span class="floating-label">Browser Storage</span>
+              <strong class="floating-value">Saved Automatically</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Five Learning Paths Section -->
+    <section class="section section-alt" id="paths" aria-labelledby="paths-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Structured Roadmaps</span>
+          <h2 id="paths-title" class="section-title">Explore Five Career Learning Paths</h2>
+          <p class="section-subtitle">
+            Each path organizes foundational concepts, core tools, and applied milestones into
+            three clear phases. Open any roadmap to check off milestones as you learn.
+          </p>
+        </div>
+
+        <div class="paths-grid" id="pathsGrid">
+          <!-- Rendered by script.js: 5 path cards + 1 balanced Quiz CTA card -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Interactive Career Discovery Quiz -->
+    <section class="section" id="quiz" aria-labelledby="quiz-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Career Discovery Quiz</span>
+          <h2 id="quiz-title" class="section-title">Find the Path That Fits How You Think</h2>
+          <p class="section-subtitle">
+            Answer six quick questions about your interests, problem-solving style, and goals.
+            A transparent rule-based scoring engine compares your answers across all five tracks.
+          </p>
+        </div>
+
+        <div class="quiz-shell reveal reveal-delay-1" id="quizContainer">
+          <!-- Dynamically rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Functional Weekly Study Planner -->
+    <section class="section section-alt" id="planner" aria-labelledby="planner-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Weekly Study Planner</span>
+          <h2 id="planner-title" class="section-title">Build a Realistic Mon–Sun Study Routine</h2>
+          <p class="section-subtitle">
+            Add custom sessions or load a starter template for any path. Your tasks and progress
+            update live and persist right in your browser using <code>localStorage</code>.
+          </p>
+        </div>
+
+        <!-- Live Computed Summary Strip -->
+        <div class="planner-stats reveal">
+          <div class="stat-card">
+            <span class="stat-label">Planned This Week</span>
+            <strong class="stat-value" id="statTotalHours">0.0 hrs</strong>
+            <span class="stat-meta" id="statTotalSessions">0 sessions scheduled</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Completed Sessions</span>
+            <strong class="stat-value" id="statTasksDone">0 / 0</strong>
+            <span class="stat-meta" id="statDoneMinutes">0 min completed</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Completion Rate</span>
+            <strong class="stat-value" id="statCompletion">0%</strong>
+            <div class="mini-progress-track" aria-hidden="true">
+              <div class="mini-progress-fill" id="statCompletionBar"></div>
+            </div>
+          </div>
+          <div class="stat-card stat-card-chart">
+            <span class="stat-label">Daily Study Mix</span>
+            <div class="daily-mix-chart" id="dailyMixChart" aria-label="Minutes planned per day">
+              <!-- Bars populated by script.js -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Planner Action Bar -->
+        <div class="planner-toolbar reveal">
+          <div class="planner-preset-group">
+            <label for="presetPathSelect" class="sr-only">Choose sample week learning path</label>
+            <select id="presetPathSelect" class="form-control form-control-sm">
+              <option value="ai-ml">AI &amp; ML Template</option>
+              <option value="web-dev">Web Development Template</option>
+              <option value="data-science">Data Science Template</option>
+              <option value="ui-ux">UI/UX Template</option>
+              <option value="cybersecurity">Cybersecurity Template</option>
+            </select>
+            <button type="button" class="btn btn-secondary btn-sm" id="loadPresetBtn">
+              Load Sample Week
+            </button>
+          </div>
+
+          <div class="planner-action-buttons">
+            <button type="button" class="btn btn-primary btn-sm" id="toggleTaskFormBtn" aria-expanded="false" aria-controls="taskFormPanel">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+                <path d="M12 5v14M5 12h14"></path>
+              </svg>
+              <span>Add Task</span>
+            </button>
+            <button type="button" class="btn btn-ghost btn-sm" id="printPlannerBtn">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                <rect x="6" y="14" width="12" height="8"></rect>
+              </svg>
+              <span>Print</span>
+            </button>
+            <button type="button" class="btn btn-ghost btn-sm btn-danger-ghost" id="clearPlannerBtn">
+              Clear Week
+            </button>
+          </div>
+        </div>
+
+        <!-- Collapsible Add / Edit Task Composer -->
+        <div class="task-form-panel" id="taskFormPanel" hidden>
+          <form id="taskForm" novalidate>
+            <div class="task-form-header">
+              <h3 id="taskFormHeading">Add Study Session</h3>
+              <button type="button" class="icon-btn icon-btn-sm" id="taskCloseBtn" aria-label="Close task form">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                  <path d="M6 6l12 12M18 6L6 18"></path>
+                </svg>
+              </button>
+            </div>
+            <input type="hidden" id="taskEditId" value="" />
+            <div class="task-form-grid">
+              <div class="form-group form-span-2">
+                <label for="taskTitle">Session Title <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="taskTitle"
+                  class="form-control"
+                  maxlength="80"
+                  placeholder="e.g., Practice CSS Grid layout exercises"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="taskPath">Learning Path</label>
+                <select id="taskPath" class="form-control">
+                  <option value="ai-ml">AI &amp; ML</option>
+                  <option value="web-dev">Web Development</option>
+                  <option value="data-science">Data Science</option>
+                  <option value="ui-ux">UI/UX</option>
+                  <option value="cybersecurity">Cybersecurity</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="taskDay">Day of Week</label>
+                <select id="taskDay" class="form-control">
+                  <option value="Mon">Monday</option>
+                  <option value="Tue">Tuesday</option>
+                  <option value="Wed">Wednesday</option>
+                  <option value="Thu">Thursday</option>
+                  <option value="Fri">Friday</option>
+                  <option value="Sat">Saturday</option>
+                  <option value="Sun">Sunday</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="taskDuration">Duration</label>
+                <select id="taskDuration" class="form-control">
+                  <option value="30">30 min</option>
+                  <option value="45">45 min</option>
+                  <option value="60" selected>60 min (1 hr)</option>
+                  <option value="90">90 min (1.5 hrs)</option>
+                  <option value="120">120 min (2 hrs)</option>
+                  <option value="180">180 min (3 hrs)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="taskPriority">Focus Type</label>
+                <select id="taskPriority" class="form-control">
+                  <option value="Core">Core Concept</option>
+                  <option value="Review">Review &amp; Practice</option>
+                  <option value="Project">Hands-on Project</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="taskNotes">Short Note (optional)</label>
+                <input
+                  type="text"
+                  id="taskNotes"
+                  class="form-control"
+                  maxlength="120"
+                  placeholder="Topic, chapter, or mini-goal"
+                />
+              </div>
+              <div class="form-group">
+                <label for="taskLessonId">Linked Study Lesson</label>
+                <select id="taskLessonId" class="form-control">
+                  <option value="auto">Auto-match by topic</option>
+                  <option value="none">None (Browse Library)</option>
+                </select>
+              </div>
+            </div>
+            <p class="field-error" id="taskFormError" role="alert" hidden></p>
+            <div class="task-form-actions">
+              <button type="button" class="btn btn-secondary btn-sm" id="taskCancelBtn">Cancel</button>
+              <button type="submit" class="btn btn-primary btn-sm" id="taskSubmitBtn">Save Session</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Planner Filter Strip -->
+        <div class="planner-filters">
+          <div class="filter-tabs" role="tablist" aria-label="Filter tasks by status">
+            <button type="button" class="filter-tab active" data-status="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-tab" data-status="pending" role="tab" aria-selected="false">Pending</button>
+            <button type="button" class="filter-tab" data-status="done" role="tab" aria-selected="false">Completed</button>
+          </div>
+          <div class="planner-filter-right">
+            <label for="plannerFilterPath" class="sr-only">Filter planner by learning path</label>
+            <select id="plannerFilterPath" class="form-control form-control-sm">
+              <option value="all">All Learning Paths</option>
+              <option value="ai-ml">AI &amp; ML</option>
+              <option value="web-dev">Web Development</option>
+              <option value="data-science">Data Science</option>
+              <option value="ui-ux">UI/UX</option>
+              <option value="cybersecurity">Cybersecurity</option>
+            </select>
+            <span class="result-count" id="plannerFilterCount">Showing 0 sessions</span>
+          </div>
+        </div>
+
+        <!-- Mon–Sun Responsive Board -->
+        <div class="planner-grid" id="plannerGrid">
+          <!-- Rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Project Idea Generator -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Project Idea Generator</span>
+          <h2 id="projects-title" class="section-title">Turn Theory Into Portfolio Projects</h2>
+          <p class="section-subtitle">
+            Filter our curated bank of 30 predefined project ideas by track, difficulty, and time
+            scope—then save favorites or drop the starter milestone directly into your planner.
+          </p>
+        </div>
+
+        <div class="generator-controls reveal">
+          <div class="control-item">
+            <label for="projectPathFilter">Learning Path</label>
+            <select id="projectPathFilter" class="form-control">
+              <option value="all">All Learning Paths</option>
+              <option value="ai-ml">AI &amp; ML</option>
+              <option value="web-dev">Web Development</option>
+              <option value="data-science">Data Science</option>
+              <option value="ui-ux">UI/UX</option>
+              <option value="cybersecurity">Cybersecurity</option>
+            </select>
+          </div>
+          <div class="control-item">
+            <label for="projectLevelFilter">Skill Level</label>
+            <select id="projectLevelFilter" class="form-control">
+              <option value="all">Any Level</option>
+              <option value="Beginner">Beginner</option>
+              <option value="Intermediate">Intermediate</option>
+              <option value="Advanced">Advanced</option>
+            </select>
+          </div>
+          <div class="control-item">
+            <label for="projectScopeFilter">Project Scope</label>
+            <select id="projectScopeFilter" class="form-control">
+              <option value="all">Any Scope</option>
+              <option value="Weekend">Weekend</option>
+              <option value="1–2 Weeks">1–2 Weeks</option>
+              <option value="Capstone">Capstone</option>
+            </select>
+          </div>
+          <div class="control-actions">
+            <button type="button" class="btn btn-primary" id="generateProjectBtn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12a9 9 0 1 1-2.64-6.36"></path>
+                <path d="M21 3v6h-6"></path>
+              </svg>
+              <span>Generate Idea</span>
+            </button>
+            <button type="button" class="btn btn-secondary" id="toggleSavedProjectsBtn" aria-expanded="false" aria-controls="savedProjectsPanel">
+              Saved (<span id="savedProjectsCount">0</span>)
+            </button>
+          </div>
+        </div>
+
+        <div id="projectCardOutput" class="project-output reveal reveal-delay-1" aria-live="polite">
+          <!-- Featured generated project card rendered by script.js -->
+        </div>
+
+        <!-- Saved Project Ideas Drawer -->
+        <div class="saved-panel" id="savedProjectsPanel" hidden>
+          <div class="saved-panel-header">
+            <h3>Saved Project Ideas</h3>
+            <button type="button" class="btn btn-ghost btn-sm" id="closeSavedProjectsBtn">Hide</button>
+          </div>
+          <div id="savedProjectsList" class="saved-grid">
+            <!-- Rendered by script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5b. Study Materials & Learning Library -->
+    <section class="section section-alt" id="study-materials" aria-labelledby="study-materials-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Study Materials &amp; Learning Library</span>
+          <h2 id="study-materials-title" class="section-title">Learn Core Concepts Right Inside PathPilot</h2>
+          <p class="section-subtitle">
+            Explore 15 original, beginner-friendly lessons across all five tracks. Expand any
+            module to preview key ideas, read the full interactive guide, answer practice checks,
+            and save your progress automatically.
+          </p>
+        </div>
+
+        <!-- Learning Progress Tracker Bar -->
+        <div class="study-progress-card reveal" aria-label="Study materials completion tracker">
+          <div class="study-progress-top">
+            <div>
+              <span class="stat-label">Overall Study Progress</span>
+              <div class="study-progress-headline">
+                <strong id="studyCompletedCount">0</strong>
+                <span>of <span id="studyTotalCount">15</span> lessons completed</span>
+              </div>
+            </div>
+            <div class="study-progress-percent" id="studyProgressPercent">0%</div>
+          </div>
+          <div class="study-progress-track" role="progressbar" id="studyProgressBar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Overall lesson completion">
+            <div class="study-progress-fill" id="studyProgressFill"></div>
+          </div>
+          <div class="study-cat-progress" id="studyCategoryProgress" aria-label="Progress by category">
+            <!-- Populated by script.js -->
+          </div>
+        </div>
+
+        <!-- Interactive Full Lesson Reader Panel (shown when reading a lesson) -->
+        <article class="lesson-reader-card" id="lessonReaderPanel" hidden aria-live="polite">
+          <!-- Populated dynamically by script.js -->
+        </article>
+
+        <!-- Library Search, Category & Status Filters -->
+        <div id="studyLibraryControls">
+          <div class="study-toolbar reveal">
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="M21 21l-4.35-4.35"></path>
+              </svg>
+              <label for="studySearch" class="sr-only">Search study materials</label>
+              <input
+                type="search"
+                id="studySearch"
+                class="form-control"
+                placeholder="Search lessons, concepts, code topics, or exercises..."
+              />
+              <button type="button" class="search-clear" id="clearStudySearch" aria-label="Clear lesson search" hidden>&times;</button>
+            </div>
+
+            <div class="study-filter-right">
+              <div class="filter-tabs" role="tablist" aria-label="Filter lessons by status">
+                <button type="button" class="filter-tab study-status-tab active" data-study-status="all" role="tab" aria-selected="true">All</button>
+                <button type="button" class="filter-tab study-status-tab" data-study-status="todo" role="tab" aria-selected="false">Not Done</button>
+                <button type="button" class="filter-tab study-status-tab" data-study-status="completed" role="tab" aria-selected="false">Completed</button>
+              </div>
+              <span class="result-count" id="studyResultCount">Showing 15 modules</span>
+            </div>
+          </div>
+
+          <div class="path-pills-bar reveal" id="studyCategoryPills" role="tablist" aria-label="Filter study materials by category">
+            <!-- Populated by script.js -->
+          </div>
+
+          <div class="study-modules-grid" id="studyModulesGrid">
+            <!-- Populated by script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Learning Resources Hub -->
+    <section class="section" id="resources" aria-labelledby="resources-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Resources Hub</span>
+          <h2 id="resources-title" class="section-title">Curated Free &amp; Official Learning Guides</h2>
+          <p class="section-subtitle">
+            Skip broken tutorials. Filter reputable documentation, interactive courses, and practice
+            platforms across all five paths, and bookmark the links you return to most.
+          </p>
+        </div>
+
+        <div class="resources-toolbar reveal">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="M21 21l-4.35-4.35"></path>
+            </svg>
+            <label for="resourceSearch" class="sr-only">Search learning resources</label>
+            <input
+              type="search"
+              id="resourceSearch"
+              class="form-control"
+              placeholder="Search docs, courses, tools, or topics..."
+            />
+            <button type="button" class="search-clear" id="clearResourceSearch" aria-label="Clear search" hidden>&times;</button>
+          </div>
+
+          <div class="resources-select-group">
+            <label for="resourceTypeFilter" class="sr-only">Filter by resource type</label>
+            <select id="resourceTypeFilter" class="form-control">
+              <option value="all">All Types</option>
+              <option value="Documentation">Documentation</option>
+              <option value="Course">Course</option>
+              <option value="Practice">Practice</option>
+              <option value="Reference">Reference</option>
+            </select>
+            <button type="button" class="btn btn-secondary btn-sm bookmark-filter-btn" id="resourceSavedToggle" aria-pressed="false">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+              </svg>
+              <span>Saved (<span id="resourceBookmarkCount">0</span>)</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="path-pills-bar reveal" id="resourcePathPills" role="tablist" aria-label="Filter resources by path">
+          <!-- Populated by script.js -->
+        </div>
+
+        <div class="resources-meta">
+          <span class="result-count" id="resourceResultCount">Showing 0 resources</span>
+        </div>
+
+        <div class="resources-grid" id="resourcesGrid">
+          <!-- Populated by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. How It Works -->
+    <section class="section section-alt" id="how-it-works" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">How It Works</span>
+          <h2 id="how-title" class="section-title">From Uncertain Start to Consistent Progress</h2>
+          <p class="section-subtitle">
+            Every section inside PathPilot connects together into a practical four-step workflow
+            you can follow right in your browser.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <span class="step-number">01</span>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+              </svg>
+            </div>
+            <h3>Discover Your Fit</h3>
+            <p>Take the 6-question discovery quiz to compare your preferences across AI &amp; ML, Web Dev, Data Science, UI/UX, and Cybersecurity.</p>
+            <a href="#quiz" class="step-link">Start Quiz &rarr;</a>
+          </article>
+
+          <article class="step-card reveal reveal-delay-1">
+            <span class="step-number">02</span>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"></path>
+                <path d="M9 3v15M15 6v15"></path>
+              </svg>
+            </div>
+            <h3>Map Your Roadmap</h3>
+            <p>Open your track's phase-by-phase syllabus, inspect core tools, and tick off milestones as you complete foundational topics.</p>
+            <a href="#paths" class="step-link">View Roadmaps &rarr;</a>
+          </article>
+
+          <article class="step-card reveal reveal-delay-2">
+            <span class="step-number">03</span>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                <path d="M16 2v4M8 2v4M3 10h18"></path>
+              </svg>
+            </div>
+            <h3>Plan Your Week</h3>
+            <p>Schedule focused study blocks from Monday to Sunday or load a predefined starter template tailored to your chosen path.</p>
+            <a href="#planner" class="step-link">Open Planner &rarr;</a>
+          </article>
+
+          <article class="step-card reveal reveal-delay-3">
+            <span class="step-number">04</span>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+              </svg>
+            </div>
+            <h3>Build &amp; Bookmark</h3>
+            <p>Generate scoped project ideas, send starter milestones straight to your schedule, and pair them with trusted free documentation.</p>
+            <a href="#projects" class="step-link">Generate Projects &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. About Section -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <span class="section-eyebrow">About PathPilot</span>
+          <h2 id="about-title" class="section-title">Built to Replace Overwhelm With Momentum</h2>
+          <p>
+            Choosing a specialization in tech often stalls before the first line of code. Between
+            endless playlists, conflicting advice, and sprawling roadmaps, self-learners spend more
+            time deciding <em>what</em> to learn than actually practicing.
+          </p>
+          <p>
+            PathPilot was created as an internship EdTech SaaS project to demonstrate how clean
+            frontend engineering and thoughtful UX can make self-directed learning structured and
+            calm. Everything runs right in your browser with pure HTML5, CSS3, and vanilla
+            JavaScript—no subscriptions, no black-box AI claims, and no invented metrics.
+          </p>
+          <div class="about-tags">
+            <span class="pill-tag">Semantic HTML5</span>
+            <span class="pill-tag">Modern CSS3</span>
+            <span class="pill-tag">Vanilla JavaScript</span>
+            <span class="pill-tag">Local-First State</span>
+          </div>
+        </div>
+
+        <div class="about-pillars reveal reveal-delay-1">
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 16v-4M12 8h.01"></path>
+              </svg>
+            </div>
+            <div>
+              <h3>Clarity Over Clutter</h3>
+              <p>Focused roadmaps, clean typography, and bite-sized phases help you see what matters now without drowning in jargon.</p>
+            </div>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon pillar-icon-blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <div>
+              <h3>Transparent Logic</h3>
+              <p>Every quiz score, study template, and project filter is driven by readable, deterministic JavaScript rules you can trust.</p>
+            </div>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon pillar-icon-cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </div>
+            <div>
+              <h3>Privacy-First Workspace</h3>
+              <p>Your planner sessions, roadmap checkmarks, bookmarks, and theme stay strictly inside your browser's local storage.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Interactive FAQ -->
+    <section class="section section-alt" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">FAQ</span>
+          <h2 id="faq-title" class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">
+            Quick answers about how PathPilot works, how your data is handled, and how to get the
+            most out of the study tools.
+          </p>
+        </div>
+
+        <div class="accordion reveal reveal-delay-1" id="faqAccordion">
+          <div class="accordion-item">
+            <h3 class="accordion-heading">
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-panel-1" id="faq-trigger-1">
+                <span>What is PathPilot and who is it designed for?</span>
+                <svg class="accordion-chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6"></path>
+                </svg>
+              </button>
+            </h3>
+            <div id="faq-panel-1" class="accordion-panel" role="region" aria-labelledby="faq-trigger-1" hidden>
+              <div class="accordion-content">
+                <p>PathPilot is a client-side EdTech learning companion built for students, interns, and self-learners exploring core tech domains: AI &amp; ML, Web Development, Data Science, UI/UX, and Cybersecurity.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-heading">
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-trigger-2">
+                <span>How does the Career Discovery Quiz calculate my match?</span>
+                <svg class="accordion-chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6"></path>
+                </svg>
+              </button>
+            </h3>
+            <div id="faq-panel-2" class="accordion-panel" role="region" aria-labelledby="faq-trigger-2" hidden>
+              <div class="accordion-content">
+                <p>Each answer carries predefined weights across the five learning paths. When you finish all six questions, PathPilot sums those weights and shows your exact percentage breakdown based strictly on your responses.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-heading">
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-trigger-3">
+                <span>Does PathPilot use any AI APIs, paid services, or backend servers?</span>
+                <svg class="accordion-chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6"></path>
+                </svg>
+              </button>
+            </h3>
+            <div id="faq-panel-3" class="accordion-panel" role="region" aria-labelledby="faq-trigger-3" hidden>
+              <div class="accordion-content">
+                <p>No. Every feature—the quiz, weekly study planner templates, 30-project bank, resource filters, and contact form validation—runs entirely on the client side using predefined vanilla JavaScript logic.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-heading">
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-trigger-4">
+                <span>Where are my study sessions, bookmarks, and checklist progress stored?</span>
+                <svg class="accordion-chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6"></path>
+                </svg>
+              </button>
+            </h3>
+            <div id="faq-panel-4" class="accordion-panel" role="region" aria-labelledby="faq-trigger-4" hidden>
+              <div class="accordion-content">
+                <p>All personal state is stored locally in your browser via <code>localStorage</code>. Nothing is sent to an external server. Clearing your browser site data or using the reset option below removes it.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-heading">
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-panel-5" id="faq-trigger-5">
+                <span>Can I mix tasks from multiple learning paths in one weekly plan?</span>
+                <svg class="accordion-chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6"></path>
+                </svg>
+              </button>
+            </h3>
+            <div id="faq-panel-5" class="accordion-panel" role="region" aria-labelledby="faq-trigger-5" hidden>
+              <div class="accordion-content">
+                <p>Yes. Every task has its own learning path tag and focus label. You can combine Web Development with UI/UX—or Python foundations with Data Science—and filter the board by path or completion status anytime.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-heading">
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-panel-6" id="faq-trigger-6">
+                <span>Does the website support mobile screens and dark mode?</span>
+                <svg class="accordion-chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6"></path>
+                </svg>
+              </button>
+            </h3>
+            <div id="faq-panel-6" class="accordion-panel" role="region" aria-labelledby="faq-trigger-6" hidden>
+              <div class="accordion-content">
+                <p>Yes. Layouts adapt smoothly across desktop, tablet, and mobile viewports, and the Light/Dark toggle in the top bar saves your preferred theme automatically.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-heading">
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-panel-7" id="faq-trigger-7">
+                <span>How do I reset all locally saved PathPilot data?</span>
+                <svg class="accordion-chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6"></path>
+                </svg>
+              </button>
+            </h3>
+            <div id="faq-panel-7" class="accordion-panel" role="region" aria-labelledby="faq-trigger-7" hidden>
+              <div class="accordion-content">
+                <p>
+                  You can clear your saved quiz result, roadmap checkboxes, weekly study sessions,
+                  project bookmarks, and resource bookmarks in one click:
+                  <button type="button" class="inline-link-btn" id="resetAllDataFaq">Reset all local data</button>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Contact Form Section -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-info-card reveal">
+          <span class="section-eyebrow eyebrow-light">Get In Touch</span>
+          <h2 id="contact-title" class="contact-title">Share Feedback or Suggest a Resource</h2>
+          <p class="contact-copy">
+            Have an idea for a new project prompt, spotted a broken external link, or want to leave
+            feedback on this internship project? Use the validated form to test the client-side
+            submission flow.
+          </p>
+
+          <ul class="contact-highlights">
+            <li>
+              <span class="highlight-dot" aria-hidden="true"></span>
+              <div>
+                <strong>Real-Time Validation</strong>
+                <span>Checks required fields, email format, and message length before accepting.</span>
+              </div>
+            </li>
+            <li>
+              <span class="highlight-dot" aria-hidden="true"></span>
+              <div>
+                <strong>Accessible Error Guidance</strong>
+                <span>Inline error messages link directly to inputs using ARIA attributes.</span>
+              </div>
+            </li>
+            <li>
+              <span class="highlight-dot" aria-hidden="true"></span>
+              <div>
+                <strong>Frontend Demo Notice</strong>
+                <span>Because PathPilot has no backend server, no email is transmitted externally.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact-form-card reveal reveal-delay-1">
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">Full Name <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="contactName"
+                  name="name"
+                  class="form-control"
+                  autocomplete="name"
+                  placeholder="Enter your full name"
+                  aria-describedby="contactNameError"
+                  required
+                />
+                <span class="field-error" id="contactNameError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail">Email Address <span class="req">*</span></label>
+                <input
+                  type="email"
+                  id="contactEmail"
+                  name="email"
+                  class="form-control"
+                  autocomplete="email"
+                  placeholder="you@example.com"
+                  aria-describedby="contactEmailError"
+                  required
+                />
+                <span class="field-error" id="contactEmailError" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contactTopic">Topic / Learning Path <span class="req">*</span></label>
+              <select
+                id="contactTopic"
+                name="topic"
+                class="form-control"
+                aria-describedby="contactTopicError"
+                required
+              >
+                <option value="">Select a topic...</option>
+                <option value="General Feedback">General Feedback</option>
+                <option value="AI &amp; ML Path">AI &amp; ML Path</option>
+                <option value="Web Development Path">Web Development Path</option>
+                <option value="Data Science Path">Data Science Path</option>
+                <option value="UI/UX Path">UI/UX Path</option>
+                <option value="Cybersecurity Path">Cybersecurity Path</option>
+                <option value="Suggest a Resource or Project">Suggest a Resource or Project</option>
+                <option value="Report an Issue">Report an Issue</option>
+              </select>
+              <span class="field-error" id="contactTopicError" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <div class="label-with-counter">
+                <label for="contactMessage">Message <span class="req">*</span></label>
+                <span class="char-counter" id="messageCharCount">0 / 600</span>
+              </div>
+              <textarea
+                id="contactMessage"
+                name="message"
+                class="form-control"
+                rows="5"
+                maxlength="600"
+                placeholder="Write your feedback, suggestion, or question (minimum 15 characters)..."
+                aria-describedby="contactMessageError"
+                required
+              ></textarea>
+              <span class="field-error" id="contactMessageError" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg">
+              <span>Submit Message</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+            <p class="form-disclaimer">
+              Frontend validation demo — submissions display a local confirmation card and are not sent to a server.
+            </p>
+          </form>
+
+          <!-- Clean Success Confirmation Card -->
+          <div class="contact-success" id="contactSuccessCard" role="status" aria-live="polite" hidden>
+            <div class="success-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6L9 17l-5-5"></path>
+              </svg>
+            </div>
+            <h3>Message Validated Successfully</h3>
+            <p class="success-subtitle">
+              Thank you for reaching out! Your message passed all frontend checks and is confirmed
+              below as a client-side demo (no email was transmitted).
+            </p>
+            <dl class="success-summary" id="successSummary"></dl>
+            <button type="button" class="btn btn-secondary" id="sendAnotherBtn">Send Another Message</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#top" class="brand footer-brand">
+            <img src="assets/logo-mark.svg" alt="" width="34" height="34" class="brand-logo" />
+            <span class="brand-text">Path<span class="text-gradient">Pilot</span></span>
+          </a>
+          <p class="footer-description">
+            Your smart, client-side learning companion for exploring tech tracks, planning weekly
+            study habits, and building scoped portfolio projects.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="#study-materials">Study Materials</a></li>
+            <li><a href="#quiz">Discovery Quiz</a></li>
+            <li><a href="#planner">Weekly Planner</a></li>
+            <li><a href="#projects">Project Generator</a></li>
+            <li><a href="#resources">Resources Hub</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Learning Paths</h4>
+          <ul>
+            <li><button type="button" class="footer-path-btn" data-open-path="ai-ml">AI &amp; ML</button></li>
+            <li><button type="button" class="footer-path-btn" data-open-path="web-dev">Web Development</button></li>
+            <li><button type="button" class="footer-path-btn" data-open-path="data-science">Data Science</button></li>
+            <li><button type="button" class="footer-path-btn" data-open-path="ui-ux">UI/UX</button></li>
+            <li><button type="button" class="footer-path-btn" data-open-path="cybersecurity">Cybersecurity</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#about">About PathPilot</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><button type="button" class="footer-path-btn" id="resetAllDataFooter">Reset Local Data</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 PathPilot. Built with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+        <a href="#top" class="back-to-top" id="backToTop">
+          <span>Back to top</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Roadmap Modal -->
+  <div class="modal" id="roadmapModal" role="dialog" aria-modal="true" aria-labelledby="roadmapModalTitle" hidden>
+    <div class="modal-backdrop" id="roadmapModalBackdrop"></div>
+    <div class="modal-dialog modal-lg">
+      <button type="button" class="icon-btn modal-close" id="roadmapCloseBtn" aria-label="Close roadmap modal">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"></path>
+        </svg>
+      </button>
+      <div id="roadmapModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Accessible Planner Lesson Slide-Over Side Panel -->
+  <div class="lesson-drawer" id="lessonDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerLessonTitle" hidden>
+    <div class="lesson-drawer-backdrop" id="lessonDrawerBackdrop"></div>
+    <aside class="lesson-drawer-panel" id="lessonDrawerPanel">
+      <!-- Populated dynamically by script.js using shared STUDY_MODULES data -->
+    </aside>
+  </div>
+
+  <!-- Accessible Custom Confirmation Modal -->
+  <div class="modal" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle" aria-describedby="confirmMessage" hidden>
+    <div class="modal-backdrop" id="confirmModalBackdrop"></div>
+    <div class="modal-dialog modal-sm">
+      <h3 id="confirmTitle" class="confirm-title">Are you sure?</h3>
+      <p id="confirmMessage" class="confirm-message"></p>
+      <div class="confirm-actions">
+        <button type="button" class="btn btn-secondary btn-sm" id="confirmCancelBtn">Cancel</button>
+        <button type="button" class="btn btn-danger btn-sm" id="confirmOkBtn">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Non-blocking Toast Notification Container -->
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="PathPilot logo mark">
+  <defs>
+    <linearGradient id="ppMarkGrad" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="52%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="ppHighlight" x1="0" y1="0" x2="0" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#ppMarkGrad)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" stroke="url(#ppHighlight)" stroke-width="1.5"/>
+  <path d="M17.5 34.5L46.5 17.5L36.5 46.5L31.5 33.5L17.5 34.5Z" fill="#FFFFFF"/>
+  <path d="M31.5 33.5L46.5 17.5L36.5 46.5L31.5 33.5Z" fill="#CFFAFE" fill-opacity="0.72"/>
+  <circle cx="18.5" cy="45.5" r="3.75" fill="#67E8F9"/>
+</svg>
